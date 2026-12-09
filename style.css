@@ -158,6 +158,14 @@ h2 {
 .education .entry { margin-bottom: .3rem; }
 .education strong { font-weight: 600; }
 
+/* references: same quiet style as education, three columns */
+.references { margin-top: 2rem; font-size: .78rem; color: var(--muted); }
+.references h2 { font-size: .85rem; margin: 0 0 .5rem; }
+.references .ref-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: .7rem 1.5rem; }
+.references a { color: inherit; }
+.references strong { font-weight: 600; }
+@media (max-width: 640px) { .references .ref-grid { grid-template-columns: 1fr; } }
+
 .footnote {
   margin-top: 2.5rem;
   font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
